@@ -14,5 +14,7 @@ As a result, you should be able to run this commands from your console:
 
 ## How to run the project
 Navigate to your project in the console and type the command:
+
     grails run-app
+
 After Grails sets up all the necessary dependencies, you will be asked to open `http://localhost:8080/revizor/` URL in your browser.
