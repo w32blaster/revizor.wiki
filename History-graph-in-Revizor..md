@@ -1,0 +1,1 @@
+This article explains the principle of work of the _com.revizor.repos.GraphBuilder_ that helps to build a history tree.
