@@ -35,3 +35,9 @@ Here I displayed each curve in square brackets. As you can see, there are few ty
  * BACK_SLASH - curve goes back to left, when a branch is merged to another one or branch passes aroung some another branch. Example, C-D
 
 **Array of curves** - is the array of curve types filled for each Commit object. After the preparation it will be easy to draw it in SVG using these types.
+
+## How branche shape is calculated
+
+TODO: _addLinesBetweenTwoNodes - add branch by branch
+
+## How the bracnh is drawn using SVG
