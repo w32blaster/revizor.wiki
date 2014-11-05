@@ -17,3 +17,27 @@ Navigate to your project in the console and type the command:
     grails -reloading run-app
 
 After Grails sets up all the necessary dependencies, you will be asked to open `http://localhost:8080/revizor/` URL in your browser.
+
+## How to build the project
+
+There are two options how you can deploy/execute the Revizor on your server: as standalone JAR file or as WAR archive.
+
+### 1. Executable Jar file
+
+To build JAR file please run this command:
+
+    grails prod build-standalone revizor.jar
+
+As result, you will get the file **revizor.jar** in the *target* folder, that contains Jetty, database and all other settings and can be executed as simply:
+
+   java -jar revizor.jar
+
+For all other properties, please, refer to the [grails-standalone plugin manual](http://grails-plugins.github.io/grails-standalone/docs/manual/guide/running.html)
+
+### 2. WAR file
+
+To build a WAR file simply run the command:
+
+    grails war
+
+As result you will find **revizor-[version].war** file in the *target* directory. You can deploy this archive to any container you want.
