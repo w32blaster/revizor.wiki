@@ -21,5 +21,5 @@ When Revizor pulls this commit, it automatically will create an review with thes
 
 * **header**: "Fix the broken layout"
 * **description**: "Within this commit I repaired the broken layout on the user settings page."
-* **author**: _max@company.com_ (in this user does not exist in the Revizor system, this review will be ignored!)
+* **author**: _max@company.com_ (if this user does not exist in the Revizor system, the upcoming review will be ignored!)
 * **reviewers**: _john@company.com_ and _alice@company.com_. If these users do not exist in the Revizor, then a review will be created without reviewers
