@@ -8,4 +8,4 @@ When you try to add new repo to Revizor, it asks you to provide an URL. There ar
 
 # User and password
 
-Optional values. It is used only to clone a repo. In case of public repositories (like GitHub or Bitbucket) you don't have to specify any credentials.
+Optional values. It is used only to clone a repo. In case of public repositories (like GitHub or Bitbucket) you don't have to specify any credentials. **Passwords are stored as plain text in the local database!**
