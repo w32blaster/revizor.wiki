@@ -27,6 +27,10 @@ But if your public key requests a passphrase, then you can provide it in the URL
 
 `ssh://username:password@10.10.10.10/home/git/my-repo.git`
 
+## Folder
+
+The name of folder under `~/.revizor/repo/` where your repository will be installed. It must be unique for each repository.
+
 ## User and password
 
 Optional values. It is used only to clone a repo. In case of public repositories (like GitHub or Bitbucket) you don't have to specify any credentials. **Passwords are stored as plain text in the local database!**
