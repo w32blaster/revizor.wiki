@@ -29,7 +29,7 @@ But if your public key requests a passphrase, then you can provide it in the URL
 
 ## Folder
 
-The name of folder under `~/.revizor/repo/` where your repository will be installed. It must be unique for each repository.
+The name of folder under `~/.revizor/repo/` where your repository will be cloned. It must be unique for each repository.
 
 ## User and password
 
