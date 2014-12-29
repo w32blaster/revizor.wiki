@@ -2,3 +2,26 @@ Revizor has interaction with issue trackers. Currently it supports:
 
 * [YouTrack](https://www.jetbrains.com/youtrack/)
 * GitHub Issues
+
+Basically, interaction means two points:
+
+1. Revizor may request a details about any specific ticket
+2. Revizor may notify a tracker about review status and provide links to reviews
+
+In order to set up connection between Revizor and an issue tracker, you need to provide few properties. The most important is the **issue key pattern** and **url**.
+
+## Issue Pattern Key
+
+In order to differ different keys (especially, working with [Smart commits](https://github.com/w32blaster/revizor/wiki/Smart-commits)) you need to specify a pattern for Revizor. The key point is you need to give pattern as specific as possible, especially if you are using few trackers.
+
+Let's say, you work with private tracker YouTrack and also you have a public module hosted on GitHub. You are using both trackers simultaneously. Youtrack has keys as *"ABBR-[number]"* and GitHub Issues uses only number, like this one *"[number]"*. Thus, when you leave a message under your commit like this one:
+
+```
+This is a demo commit message +review #ABBR-07 #23
+```
+
+... then Revizor extracts two issue tickets: the **ABBR-07** associated with your YouTrack and **23** associated with your GitHub Issues page. The upcoming reivew will be linked with those two issues. That means:
+
+1. Revizor will send notifications (comment) to both trackers, that the review was created. It will send all the necessary information about that review
+2. Both issues will be displayed in the review description area
+3. When author will finish review, both trackers will be notified again
