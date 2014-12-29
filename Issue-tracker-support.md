@@ -38,4 +38,9 @@ To find more information about Smart Commits, please refer to the page [Smart co
 
 You can always assign existing review to an issue, by clicking "Assign" button
 
-##
+## Url
+
+URL is a API address of the specified issue tracker. Here are examples of proper URLs for some trackers:
+
+* `https://api.github.com/username/projectname/issues` - for the GitHub. Replace tokents *username* and *projectname* with according values
+* `https://youtrack.yourdomain.com` - for YouTrack. You should specify just a base address of your YouTrack
