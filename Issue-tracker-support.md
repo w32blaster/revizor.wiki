@@ -14,6 +14,8 @@ In order to set up connection between Revizor and an issue tracker, you need to 
 
 In order to differ different keys (especially, working with [Smart commits](https://github.com/w32blaster/revizor/wiki/Smart-commits)) you need to specify a pattern for Revizor. The key point is you need to give pattern as specific as possible, especially if you are using few trackers.
 
+Pattern are written as Regular Expressions. Please, use any tools such https://regex101.com/ to help you build your pattern. **Note,**, hash-sigh (#) is not included to the pattern!
+
 Let's say, you work with private tracker YouTrack and also you have a public module hosted on GitHub. You are using both trackers simultaneously. Youtrack has keys as *"ABBR-[number]"* and GitHub Issues uses only number, like this one *"[number]"*. Thus, when you leave a message under your commit like this one:
 
 ```
@@ -35,3 +37,5 @@ To find more information about Smart Commits, please refer to the page [Smart co
 ## Assign existing reivew to an issue
 
 You can always assign existing review to an issue, by clicking "Assign" button
+
+##
