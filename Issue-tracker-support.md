@@ -25,3 +25,9 @@ This is a demo commit message +review #ABBR-07 #23
 1. Revizor will send notifications (comment) to both trackers, that the review was created. It will send all the necessary information about that review
 2. Both issues will be displayed in the review description area
 3. When author will finish review, both trackers will be notified again
+
+To find more information about Smart Commits, please refer to the page [Smart commits in Wiki](https://github.com/w32blaster/revizor/wiki/Smart-commits).
+
+## Assign existing reivew to an issue
+
+You can always assign existing review to an issue, by clicking "Assign" button
