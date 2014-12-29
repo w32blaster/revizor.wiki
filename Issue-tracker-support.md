@@ -26,6 +26,11 @@ This is a demo commit message +review #ABBR-07 #23
 2. Both issues will be displayed in the review description area
 3. When author will finish review, both trackers will be notified again
 
+It should look something like this:
+
+file:///home/ilja/Pictures/Selection_024.jpg
+
+
 To find more information about Smart Commits, please refer to the page [Smart commits in Wiki](https://github.com/w32blaster/revizor/wiki/Smart-commits).
 
 ## Assign existing reivew to an issue
