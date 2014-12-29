@@ -28,7 +28,7 @@ This is a demo commit message +review #ABBR-07 #23
 
 It should look something like this:
 
-/home/ilja/Pictures/Selection_024.jpg
+![YouTrack with Revizor notifications](http://ic.pics.livejournal.com/w32blaster/10219455/97863/97863_original.jpg)
 
 To find more information about Smart Commits, please refer to the page [Smart commits in Wiki](https://github.com/w32blaster/revizor/wiki/Smart-commits).
 
