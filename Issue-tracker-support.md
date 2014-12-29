@@ -28,8 +28,7 @@ This is a demo commit message +review #ABBR-07 #23
 
 It should look something like this:
 
-file:///home/ilja/Pictures/Selection_024.jpg
-
+/home/ilja/Pictures/Selection_024.jpg
 
 To find more information about Smart Commits, please refer to the page [Smart commits in Wiki](https://github.com/w32blaster/revizor/wiki/Smart-commits).
 
