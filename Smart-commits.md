@@ -10,7 +10,7 @@ Here is the short list of supported commands:
 * `reviewer1@email.com,reviewer2@email.com` - (optional) list of emails, separated by comma. Assignees in Revizor. New review will be assigned to the given users and they will receive an email notifications
 * `#ISSUE-KEY` - (optional) if some issue trackers are set for Revizor, then current review will be associated with the given issue(s). Please check [Issue Tracker support](https://github.com/w32blaster/revizor/wiki/Issue-tracker-support) page for details.
 
-### Create a review
+### Create a review (example)
 
 **+review reviewer1@email.com,reviewer2@email.com #ISSUE-KEY-01 #ISSUE-KEY-02 [end of line]** - when Revizor detects this command, it creates new review with current revision. The author will be the CVS committer, header and message will be extracted from the commit message. 
 
