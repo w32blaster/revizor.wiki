@@ -40,6 +40,8 @@ user settings page.
 
 When Revizor pulls this commit, it automatically will create an review with these details:
 
+| Field | Value |
+|---|---|
 | **header** | "Fix the broken layout"  |
 | **description** | "Within this commit I repaired the broken layout on the user settings page."  |
 | **author**  |  _max@company.com_ (**if this user does not exist in the Revizor system or no one user has this alias, then the upcoming review will be ignored!**) |
