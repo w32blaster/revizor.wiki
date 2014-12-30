@@ -20,9 +20,13 @@ where
 
 ### Create a review (example)
 
-**+review reviewer1@email.com reviewer2@email.com #ISSUE-KEY-01 #ISSUE-KEY-02** - when Revizor detects this command, it creates new review with current revision. The author will be the CVS committer, header and message will be extracted from the commit message. 
+When Revizor detects this command, it creates new review with current revision:
 
-Each user in Revizor can have any number of aliaces: alternative emails that should be associated with this user.
+```
++review reviewer1@email.com reviewer2@email.com #ISSUE-KEY-01 #ISSUE-KEY-02
+```
+
+The author will be the CVS committer, header and message will be extracted from the commit message. Each user in Revizor can have any number of aliaces: alternative emails that could be associated with this user.
 
 For example, a developer with email _max@company.com_ can commit the changeset to the Git/Mercurial and leave this message (regarding [common rules for commit messages](http://git-scm.com/book/ch5-2.html#Commit-Guidelines)):
 
