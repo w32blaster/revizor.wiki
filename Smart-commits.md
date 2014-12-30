@@ -46,7 +46,7 @@ When Revizor pulls this commit, it automatically will create an review with thes
 | **description** | "Within this commit I repaired the broken layout on the user settings page."  |
 | **author**  |  _max@company.com_ (**if this user does not exist in the Revizor system or no one user has this alias, then the upcoming review will be ignored!**) |
 | **reviewers** |  _john@company.com_ and _alice@company.com_. If these users do not exist in the Revizor, then a review will be created without reviewers |
-| **issue ticket** | let's assume, there is at least one issue tracker in Revizor, having the pattern `KEY-\d+`. Then the current review will be associated with the issue tile having ID *KEY-1*. |
+| **issue ticket** | let's assume, there is at least one issue tracker in Revizor, having the pattern `KEY-\d+`. Then the current review will be associated with the issue having ID *KEY-1*. |
 
 ### Associate a review with an issue
 Please, check the page [Issue Tracker support](https://github.com/w32blaster/revizor/wiki/Issue-tracker-support) for details.
