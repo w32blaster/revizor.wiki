@@ -21,7 +21,7 @@ After the first fresh installation, Revizor [creates](https://github.com/w32blas
 
 ## 3. Add your first repository
 
-If the database is empty, you will be redirected to the view **Add new repository**. Please fill all the necessary fields to add your first repository. Click the "Create" button. Depending on your repository size, this operation could take some time.
+If the database is empty, you will be redirected to the view **Add new repository**. Fill all the necessary fields to add your first repository (please, refer to the "[Clone Repository](https://github.com/w32blaster/revizor/wiki/Clone-a-repository)" article for details). Click the "Create" button. Depending on your repository size, this operation could take some time.
 
 ![Revizor add new repository](http://ic.pics.livejournal.com/w32blaster/10219455/98492/98492_original.jpg)
 
