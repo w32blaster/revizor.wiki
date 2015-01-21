@@ -14,16 +14,16 @@ then it will be available for you in the address *http://localhost:8080/revizor*
 
 After the first fresh installation, Revizor [creates](https://github.com/w32blaster/revizor/blob/master/grails-app/conf/BootStrap.groovy) one user **Admin**.
 
-* **username**: `admin`
+* **username**: `admin@admin.com`
 * **password**: `admin123`
 
---screenshot--
+![Revizor sign in form](http://ic.pics.livejournal.com/w32blaster/10219455/98237/98237_original.jpg)
 
 ## 3. Add your first repository
 
 If the database is empty, you will be redirected to the view **Add new repository**. Please fill all the necessary fields to add your first repository. Click the "Create" button. Depending on your repository size, this operation could take some time.
 
--- screenshot--
+![Revizor add new repository](http://ic.pics.livejournal.com/w32blaster/10219455/98492/98492_original.jpg)
 
 ## 4. That's done.
 
