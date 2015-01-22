@@ -1,4 +1,4 @@
-# How to clone a repository
+# How to add new (clone) a repository
 
 ## URL
 
