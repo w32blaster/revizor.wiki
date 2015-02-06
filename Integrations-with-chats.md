@@ -9,3 +9,7 @@ Revizor supports integration with chats. The list of supported chats at this poi
 ![selection_005](https://cloud.githubusercontent.com/assets/6038179/6088316/f321078a-ae4c-11e4-8e77-81c55fbf5bd3.png)
 
 Then, from the list of available plugins choose the "HTTP POST" and activate it. You will see the URL specific for the selected room. Please, copy it.
+
+![selection_006](https://cloud.githubusercontent.com/assets/6038179/6088373/8f0ca2f8-ae4d-11e4-895e-ad7dbda463b4.png)
+
+**Step 2: create chat in Revizor**. In Revizor navigate to the "Settings">"Chats" and click the button "New chat". Paste copired URL to the field **URL**, specify any meaningful name and click "Create" button. Leave fields "username" and "passwords" empty. 
