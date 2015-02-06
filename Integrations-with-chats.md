@@ -1,0 +1,1 @@
+Revizor supports chat integration
