@@ -1,6 +1,6 @@
 Revizor supports integration with chats. The list of supported chats at this point is:
   
-   * (Kato.im)[http://kato.im/]
+   * [Kato.im](http://kato.im/)
 
 ## How to connect to Kato.im
 
