@@ -34,3 +34,11 @@ Choose the "Incoming WebHooks" and click the "Add" button. On the next step, ple
 Then you will see the **Webhook URL** specific for your account:
 
 ![Copy Webhook URL from Slack](https://cloud.githubusercontent.com/assets/6038179/6097984/60f7cd8a-afc8-11e4-9cef-98a8aabb84a6.png)
+
+**Step 2: create chat in Revizor**. In Revizor navigate to the "Settings">"Chats" and click the button "New chat". Paste copired URL to the field **URL**, specify any meaningful name and click "Create" button. Leave fields "username" and "passwords" empty. 
+
+![selection_008](https://cloud.githubusercontent.com/assets/6038179/6097994/9d98d8ce-afc8-11e4-9763-36367f99c0fa.png)
+
+That's it! Next time you will create a review, Revizor will notify Slack about it. Like so:
+
+
