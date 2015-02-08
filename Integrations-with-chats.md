@@ -12,7 +12,7 @@ Then, from the list of available plugins choose the "HTTP POST" and activate it.
 
 ![selection_006](https://cloud.githubusercontent.com/assets/6038179/6088373/8f0ca2f8-ae4d-11e4-895e-ad7dbda463b4.png)
 
-**Step 2: create chat in Revizor**. In Revizor navigate to the "Settings">"Chats" and click the button "New chat". Paste copired URL to the field **URL**, specify any meaningful name and click "Create" button. Leave fields "username" and "passwords" empty. 
+**Step 2: create chat in Revizor**. In Revizor navigate to the "Settings">"Chats" and click the button "New chat". Paste copired URL to the field **URL**, specify any meaningful name and click "Create" button. Leave fields "channel", "username" and "passwords" empty. 
 
 ![selection_007](https://cloud.githubusercontent.com/assets/6038179/6088412/0199cfd0-ae4e-11e4-83af-2fa151af0b3b.png)
 
