@@ -17,7 +17,8 @@ Then, from the list of available plugins choose the "HTTP POST" and activate it.
 
 **Step 2: create chat in Revizor**. In Revizor navigate to the "Settings">"Chats" and click the button "New chat". Paste copired URL to the field **URL**, specify any meaningful name and click "Create" button. Leave fields "channel", "username" and "passwords" empty. 
 
-![selection_007](https://cloud.githubusercontent.com/assets/6038179/6088412/0199cfd0-ae4e-11e4-83af-2fa151af0b3b.png)
+![selection_014](https://cloud.githubusercontent.com/assets/6038179/6098029/7929af26-afc9-11e4-83c3-73ed6e65d368.png)
+
 
 That's it. Next time you create or close a review, Revizor will send a notification to a Kato.im chat.
 
