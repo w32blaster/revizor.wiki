@@ -11,8 +11,12 @@ At this moment the Revizor supports integrations with:
 * [YouTrack](https://www.jetbrains.com/youtrack/)
 * GitHub issues
 
+Read more: [Issue Tracker support](https://github.com/w32blaster/revizor/wiki/Issue-tracker-support)
+
 ## Chats
 
 * [Kato.im](http://www.kato.im)
+
+Read more: [Integrations with chats](https://github.com/w32blaster/revizor/wiki/Issue-tracker-support)
 
 _If you require to integrate Revizor with another service, please, create the issue ticket or consider to participate in the development and send us the pull request. Thank you._
