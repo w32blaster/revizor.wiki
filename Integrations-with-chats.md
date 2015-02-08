@@ -41,4 +41,4 @@ Then you will see the **Webhook URL** specific for your account:
 
 That's it! Next time you will create a review, Revizor will notify Slack about it. Like so:
 
-![selection_010](https://cloud.githubusercontent.com/assets/6038179/6098007/d081a3e2-afc8-11e4-92b4-9f3dc4dbf4c3.png)
+![Revizor sends notifications to Slack](https://cloud.githubusercontent.com/assets/6038179/6098014/18b1255c-afc9-11e4-842f-c09d3834cb53.png)
