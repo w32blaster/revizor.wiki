@@ -21,8 +21,16 @@ Then, from the list of available plugins choose the "HTTP POST" and activate it.
 
 That's it. Next time you create or close a review, Revizor will send a notification to a Kato.im chat.
 
-## Hot to connect to Slack.com
+## How to connect to Slack.com
 
 **Step 1: set up channel**. Create a new channel or use existing one. Select the item "Add service integration..." from the drop-down menu in the channel's header.
 
 ![add integration for Slack](https://cloud.githubusercontent.com/assets/6038179/6097956/7b52ff52-afc7-11e4-9369-216a922f26eb.png)
+
+Choose the "Incoming WebHooks" and click the "Add" button. On the next step, please, choose desired channel that you wish to use for notifications. 
+
+![Add Webhook implementation on Slack](https://cloud.githubusercontent.com/assets/6038179/6097981/3fc3f21a-afc8-11e4-9996-8fd07c4c8b6f.png)
+
+Then you will see the **Webhook URL** specific for your account:
+
+![Copy Webhook URL from Slack](https://cloud.githubusercontent.com/assets/6038179/6097984/60f7cd8a-afc8-11e4-9cef-98a8aabb84a6.png)
