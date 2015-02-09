@@ -2,6 +2,7 @@ Revizor has interaction with issue trackers. Currently it supports:
 
 * [YouTrack](https://www.jetbrains.com/youtrack/)
 * GitHub Issues
+* [Atlassian Jira](https://www.atlassian.com/software/jira)
 
 Basically, interaction means two points:
 
@@ -14,9 +15,9 @@ In order to set up connection between Revizor and an issue tracker, you need to 
 
 In order to differ different keys (especially, working with [Smart commits](https://github.com/w32blaster/revizor/wiki/Smart-commits)) you need to specify a pattern for Revizor. The key point is you need to give pattern as specific as possible, especially if you are using few trackers.
 
-Pattern are written as Regular Expressions. Please, use any tools such https://regex101.com/ to help you build your pattern. **Note,**, hash-sigh (#) is not included to the pattern!
+Pattern are written as Regular Expressions. Please, use any tools such https://regex101.com/ to help you build your pattern. **Note,** hash-sigh (#) is not included to the pattern!
 
-Let's say, you work with private tracker YouTrack and also you have a public module hosted on GitHub. You are using both trackers simultaneously. Youtrack has keys as *"ABBR-[number]"* and GitHub Issues uses only number, like this one *"[number]"*. Thus, when you leave a message under your commit like this one:
+One project can have few issue trakers. Let's say, you work with private tracker YouTrack and also you have a public module hosted on GitHub. You are using both trackers simultaneously. Youtrack has keys as *"ABBR-[number]"* and GitHub Issues uses only number, like this one *"[number]"*. Thus, when you leave a message under your commit like this one:
 
 ```
 This is a demo commit message +review #ABBR-07 #23
@@ -44,3 +45,4 @@ URL is a API address of the specified issue tracker. Here are examples of proper
 
 * `https://api.github.com/username/projectname/issues` - for the GitHub. Replace tokents *username* and *projectname* with according values
 * `https://youtrack.yourdomain.com` - for YouTrack. You should specify just a base address of your YouTrack
+* `https://{projectname}.atlassian.net` - for Jira Cloud or your host in case of self-hosted Jira.
