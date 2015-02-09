@@ -16,6 +16,7 @@ Read more: [Issue Tracker support](https://github.com/w32blaster/revizor/wiki/In
 ## Chats
 
 * [Kato.im](http://www.kato.im)
+* [Slack](https://slack.com)
 
 Read more: [Integrations with chats](https://github.com/w32blaster/revizor/wiki/Issue-tracker-support)
 
