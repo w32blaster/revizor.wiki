@@ -9,6 +9,8 @@ Basically, interaction means two points:
 1. Revizor may request a details about any specific ticket
 2. Revizor may notify a tracker about review status and provide links to reviews
 
+![Link to Jira issue from Revizor](https://cloud.githubusercontent.com/assets/6038179/6118040/698aa974-b0b1-11e4-93d9-2054a0360d0b.png)
+
 In order to set up connection between Revizor and an issue tracker, you need to provide few properties. The most important is the **issue key pattern** and **url**.
 
 ## Issue Pattern Key
@@ -46,3 +48,4 @@ URL is a API address of the specified issue tracker. Here are examples of proper
 * `https://api.github.com/username/projectname/issues` - for the GitHub. Replace tokents *username* and *projectname* with according values
 * `https://youtrack.yourdomain.com` - for YouTrack. You should specify just a base address of your YouTrack
 * `https://{projectname}.atlassian.net` - for Jira Cloud or your host in case of self-hosted Jira.
+
