@@ -35,6 +35,11 @@ It should look something like this:
 
 ![YouTrack with Revizor notifications](http://ic.pics.livejournal.com/w32blaster/10219455/97863/97863_original.jpg)
 
+Or, the same result in Jira:
+
+![selection_016](https://cloud.githubusercontent.com/assets/6038179/6118052/803a0a2a-b0b1-11e4-8d0e-e3cff7c43f46.png)
+
+
 To find more information about Smart Commits, please refer to the page [Smart commits in Wiki](https://github.com/w32blaster/revizor/wiki/Smart-commits).
 
 ## Assign existing reivew to an issue
