@@ -13,6 +13,10 @@ Basically, interaction means two points:
 
 In order to set up connection between Revizor and an issue tracker, you need to provide few properties. The most important is the **issue key pattern** and **url**.
 
+# Create connection with an issue tracker
+
+![Revizor ointegration with Jira](https://cloud.githubusercontent.com/assets/6038179/6175289/448fc7d8-b2ed-11e4-848c-e5057f784d73.png)
+
 ## Issue Pattern Key
 
 In order to differ different keys (especially, working with [Smart commits](https://github.com/w32blaster/revizor/wiki/Smart-commits)) you need to specify a pattern for Revizor. The key point is you need to give pattern as specific as possible, especially if you are using few trackers.
