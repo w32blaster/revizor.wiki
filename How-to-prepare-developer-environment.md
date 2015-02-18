@@ -22,9 +22,9 @@ Before you try to build Revizor on your local machine, you shoul install locally
  * install it into your local Maven repository:
 
 ```shell
-    :~/home-workspace/grails-emoji$ grails maven-install
+    :~/workspace/grails-emoji$ grails maven-install
     | Plugin packaged grails-grails-emoji-0.1.zip
-    | POM generated: /home/ilja/home-workspace/grails-emoji/target/pom.xml...
+    | POM generated: /home/user/workspace/grails-emoji/target/pom.xml...
     Maven install complete.
 ```
 
