@@ -1,14 +1,36 @@
 Here are few steps for you to quick start with Revizor.
 
-## 1. Download Revizor
+## <i class="icon-download"></i> 1. Download Revizor
 
-[Download](https://github.com/w32blaster/revizor/releases) the Revizor in the way you prefer. The easiest format is to get **Standalone JAR**. In this case you need only to execute **jar** using command:
+[Download](https://github.com/w32blaster/revizor/releases) the Revizor in the way you prefer. There are two options for you: **executable JAR** or **deployable WAR** files.
+
+### 1.1 Executable JAR file
+
+The easiest format is to get **Standalone JAR**.
+
+ > Before running, please, modify the file <i class="icon-cog"></i> _revizor-config.groovy_ coming with Revizor and change necessary preferences you are interested in. This file should be in the same directory, as _revizor.jar_ file.
+
+To run Revizor using executable JAR need only to execute it using command:
 
 ```
 java -jar revizor.jar
 ```
 
-then it will be available for you in the address *http://localhost:8080/revizor*.
+then it will be available for you in the address _http://localhost:8080/revizor_. If you need to specify the host name or IP of your server, you can use **host** option. The full command should look like this:
+
+```
+java -jar revizor.jar host=yourhostname.com
+```
+
+please refer to the full list of additional arguments on the **grails-standalone** plugin [home page](http://grails-plugins.github.io/grails-standalone/docs/manual/guide/running.html) (section **«Running the server»**).
+
+### 1.2 Deployable WAR file
+
+Another option is to use a WAR file with your server.
+
+> Before the deploying Revizor, please modify the file <i class="icon-cog"></i> _revizor-config.groovy_ coming with Revizor and change setting you need. This file should be placed in the `${userHome}/.grails/` folder.
+
+Then, just deploy the **revizor.war** file to a container you prefer, for example, Apache Tomcat and you will be able to use in a few moments by address _http://localhost:8080/revizor_.
 
 ## 2. First login
 

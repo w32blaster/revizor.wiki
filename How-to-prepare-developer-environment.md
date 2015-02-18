@@ -5,7 +5,7 @@ This article explains how to prepare your environment for the development in Gra
  * Maven
 
 ## Install Groovy and Grails
-I recommend to use tool called GVM ([offsite](http://gvmtool.net/)). It allows you to install Groovy language and the Grails framework with only few commands. Please, follow instructions on the official website and install **groovy** and **grails**. 
+I recommend to use tool called GVM ([offsite](http://gvmtool.net/)). It allows you to install Groovy language and the Grails framework with only few commands. Please, follow instructions on the official website and install **groovy** and **grails**.
 
 As a result, you should be able to run this commands from your console:
 
@@ -58,3 +58,7 @@ To build a WAR file simply run the command:
     grails war
 
 As result you will find **revizor-[version].war** file in the *target* directory. You can deploy this archive to any container you want.
+
+### How to run Revizor in production mode
+
+Please refer to the [[Quick start|Quick-start]] page for details.
