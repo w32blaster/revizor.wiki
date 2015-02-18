@@ -47,7 +47,7 @@ To build JAR file please run this command:
 
 As result, you will get the file **revizor.jar** in the *target* folder, that contains Jetty, database and all other settings and can be executed as simply:
 
-   java -jar revizor.jar
+    java -jar revizor.jar
 
 For all other properties, please, refer to the [grails-standalone plugin manual](http://grails-plugins.github.io/grails-standalone/docs/manual/guide/running.html)
 
