@@ -37,6 +37,8 @@ After Grails sets up all the necessary dependencies, you will be asked to open `
 
 ## How to build the project for production
 
+In order to automate release process, I created a shell script **release.sh** ([source code](https://github.com/w32blaster/revizor/blob/master/release.sh)), but nevertheless I am going to explain the whole process in this chapter.
+
 There are two options how you can deploy/execute the Revizor on your server: as standalone JAR file or as WAR archive.
 
 ### 1. Executable Jar file
