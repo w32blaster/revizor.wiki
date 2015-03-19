@@ -12,22 +12,6 @@ As a result, you should be able to run this commands from your console:
      $ groovy -version
      $ grails
 
-## Before building
-
-Before you try to build Revizor on your local machine, you shoul install locally one more repository. Revizor uses handwritten plugin called **grails-emoji**. I have [already posted](https://grails.org/plugins/pending/426)  it to Grails website, but it still has the "pending" status. So, if it still is not published, then you have to install it locally. It is pretty simple. Follow this steps:
-
- * Open plugin webpage: [grails-emoji plugin on Bitbucket](https://bitbucket.org/w32blaster/grails-emoji)
- * clone repository with command: `hg clone https://bitbucket.org/w32blaster/grails-emoji`
- * navigate to the folder: `cd grails-emoji`
- * install it into your local Maven repository:
-
-```shell
-    :~/workspace/grails-emoji$ grails maven-install
-    | Plugin packaged grails-grails-emoji-0.1.zip
-    | POM generated: /home/user/workspace/grails-emoji/target/pom.xml...
-    Maven install complete.
-```
-
 ## How to run the project in development mode
 Navigate to your project in the console and type the command:
 
