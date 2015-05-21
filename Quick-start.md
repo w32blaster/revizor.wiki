@@ -28,9 +28,32 @@ please refer to the full list of additional arguments on the **grails-standalone
 
 Another option is to use a WAR file with your server.
 
-> Before the deploying Revizor, please modify the file _revizor-config.groovy_ coming with Revizor and change setting you need. This file should be placed in the `${userHome}/.grails/` folder.
+> Before the deploying Revizor, please modify the file _revizor-config.groovy_ coming with Revizor and change setting you need. This file should be placed in the `${userHome}/.revizor/` folder, where ${userHome} is the home folder of user holding server process.
 
 Then, just deploy the **revizor.war** file to a container you prefer, for example, Apache Tomcat and you will be able to use in a few moments by address _http://localhost:8080/revizor_.
+
+**Example**. Let's deploy Revizor to a Tomcat. Before deploying we need to put config file to user home of Tomcat. In order to find user under whom the Tomcat is running, we should type `ps aux | grep tomcat`.
+
+```
+[ilja@home tomcat]# ps aux | grep tomcat
+tomcat   24086  0.8 11.6 12345788 3842468 ?    Sl   May20   9:16 /usr/bin/java {...}
+ilja     30800  0.0  0.0 103244   868 pts/0    S+   10:29   0:00 grep tomcat
+```
+We can see, that Tomcat was run under **tomcat** user (obviously). Then, let's find his home directory:
+
+```
+[ilja@home tomcat]# echo ~tomcat
+/usr/share/tomcat
+```
+
+Now we know, that `/usr/share/tomcat` is a home directory for Tomcat. Let's create the directory `.revizor` and copy config file to it.
+
+```
+[ilja@home tomcat]# mkdir /usr/share/tomcat/.revizor
+[ilja@home tomcat]# cp revizor-config.groovy /usr/share/tomcat/.revizor
+```
+
+and then we can deploy WAR file as usually to Tomcat's `webapp` folder.
 
 ## 2. First login
 
