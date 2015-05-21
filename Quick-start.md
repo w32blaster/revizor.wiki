@@ -62,7 +62,7 @@ After the first fresh installation, Revizor [creates](https://github.com/w32blas
 * **username**: `admin@admin.com`
 * **password**: `admin123`
 
-![Revizor sign in form](http://ic.pics.livejournal.com/w32blaster/10219455/98237/98237_original.jpg)
+![Revizor sign in form](https://cloud.githubusercontent.com/assets/6038179/7745770/98e31786-ffa5-11e4-8f89-3e77e17b5b80.jpg)
 
 ## 3. Add your first repository
 
