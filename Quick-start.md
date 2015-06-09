@@ -6,10 +6,7 @@ Here are few steps for you to quick start with Revizor.
 
 ### 1.1 Executable JAR file
 
-The easiest format is to get **Standalone JAR**.
-
- > Before running, please, modify the file _revizor-config.groovy_ coming with Revizor and change necessary preferences you are interested in. This file should be in the same directory, as _revizor.jar_ file.
-
+The easiest format is to get **Standalone JAR**, although it has narrow set of supported options.
 To run Revizor using executable JAR need only to execute it using command:
 
 ```
@@ -26,7 +23,7 @@ please refer to the full list of additional arguments on the **grails-standalone
 
 ### 1.2 Deployable WAR file
 
-Another option is to use a WAR file with your server.
+Another option is to use a WAR file with your server. This is more suitable format for production.
 
 > Before the deploying Revizor, please modify the file _revizor-config.groovy_ coming with Revizor and change setting you need. This file should be placed in the `${userHome}/.revizor/` folder, where ${userHome} is the home folder of user holding server process.
 
