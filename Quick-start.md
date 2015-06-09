@@ -61,6 +61,8 @@ After the first fresh installation, Revizor [creates](https://github.com/w32blas
 
 ![Revizor sign in form](https://cloud.githubusercontent.com/assets/6038179/7745770/98e31786-ffa5-11e4-8f89-3e77e17b5b80.jpg)
 
+_It is highly recommended to change these credentials after first login for security reasons!_
+
 ## 3. Add your first repository
 
 If the database is empty, you will be redirected to the view **Add new repository**. Fill all the necessary fields to add your first repository (please, refer to the "[Clone Repository](https://github.com/w32blaster/revizor/wiki/Clone-a-repository)" article for details). Click the "Create" button. Depending on your repository size, this operation could take some time.
