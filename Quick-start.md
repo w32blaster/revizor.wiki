@@ -23,7 +23,7 @@ please refer to the full list of additional arguments on the **grails-standalone
 
 ### 1.2 Deployable WAR file
 
-Another option is to use a WAR file with your server. This is more suitable format for production.
+Another option is to use a WAR file with your server. This is recommended format for production use.
 
 > Before the deploying Revizor, please modify the file _revizor-config.groovy_ coming with Revizor and change setting you need. This file should be placed in the `${userHome}/.revizor/` folder, where ${userHome} is the home folder of user holding server process.
 
