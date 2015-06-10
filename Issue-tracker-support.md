@@ -23,7 +23,7 @@ In order to differ different keys (especially, working with [Smart commits](http
 
 Pattern are written as Regular Expressions. Please, use any tools such https://regex101.com/ to help you build your pattern. **Note,** hash-sigh (#) is not included to the pattern!
 
-## One project can have few issue trakers. 
+## One review can have few issue trackers. 
 
 Let's say, you work with private tracker YouTrack and also you have a public module hosted on GitHub. You are using both trackers simultaneously. Youtrack has keys as *"ABBR-[number]"* and GitHub Issues uses only number, like this one *"[number]"*. Thus, when you leave a message under your commit like this one:
 
