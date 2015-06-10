@@ -17,15 +17,23 @@ If you want to add some repository from public internet with HTTPS protocol. For
 ### SSH 
 If you want to access local repository via SSH protocol. 
 
->**Note**, before you clone a repo, please make sure, that your computer where Revizor is installed has generated SSH keys. Please refer to the [GitHub Help page](https://help.github.com/articles/generating-ssh-keys/) for details. 
-
-You can leave fields _username_ and _password_ empty in case of SSH authentication. For example: 
-
-`ssh://username@10.10.10.10/home/git/my-repo.git`. 
-
-But if your public key requests a passphrase, then you can provide it in the URL, for example 
+In case if a remove SSH account asks for a password, you can provide it right in URL. Like this
 
 `ssh://username:password@10.10.10.10/home/git/my-repo.git`
+
+...but of course we don't recommend to do that for security reasons. You should exchange SSH keys with your Git server in order to provide authentication without password. To do so, please generate SSH keys under user you will run the Revizor like so:
+
+`ssh-keygen -t rsa`
+
+And then send it to the git server, like:
+
+`cat .ssh/id_rsa.pub | ssh user@gitserverhost 'cat >> .ssh/authorized_keys'`
+
+Then you will be able to login using SSH without password. As result, Revizor will be also able to clone repository without password. Then, you can specify SSH path without password
+
+`ssh://username@10.10.10.10/home/git/my-repo.git`.
+
+_Remember, that SSK key should belong to used under whom you plan to run Revizor process. In case of Tomcat, you should generate keys for user *tomcat*_
 
 ## Folder
 
