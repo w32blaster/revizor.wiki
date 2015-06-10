@@ -15,7 +15,7 @@ In order to set up connection between Revizor and an issue tracker, you need to 
 
 # Create connection with an issue tracker
 
-![Revizor ointegration with Jira](https://cloud.githubusercontent.com/assets/6038179/6178656/f9fc0fe4-b308-11e4-864d-ba061fa52c70.jpg)
+![Revizor ointegration with Jira](https://cloud.githubusercontent.com/assets/6038179/8092158/e1519b9a-0faf-11e5-8e7a-00b3ee3ee78d.png)
 
 ## Issue Pattern Key
 
