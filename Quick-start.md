@@ -67,7 +67,7 @@ _It is highly recommended to change these credentials after first login for secu
 
 If the database is empty, you will be redirected to the view **Add new repository**. Fill all the necessary fields to add your first repository (please, refer to the "[Clone Repository](https://github.com/w32blaster/revizor/wiki/Clone-a-repository)" article for details). Click the "Create" button. Depending on your repository size, this operation could take some time.
 
-![Revizor add new repository](http://ic.pics.livejournal.com/w32blaster/10219455/98492/98492_original.jpg)
+![Revizor add new repository](https://cloud.githubusercontent.com/assets/6038179/8092203/302a8790-0fb0-11e5-8e13-f8aa246b5c5e.png)
 
 ## 4. That's done.
 
