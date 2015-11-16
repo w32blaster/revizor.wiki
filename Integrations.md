@@ -8,6 +8,7 @@ At this moment the Revizor supports integrations with:
 
 ## Issue Trackers:
 
+* [Jira](https://www.atlassian.com/software/jira/)
 * [YouTrack](https://www.jetbrains.com/youtrack/)
 * GitHub issues
 
